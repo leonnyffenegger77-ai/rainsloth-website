@@ -81,7 +81,7 @@ const defaults=[55,22,0,0],values=[...defaults]
 const imgs={'night-last.jpg':'img/bean/bean9.jpeg','night-first.jpg':'img/bean/bean10.jpeg'}
 const url=file=>imgs[file]
 // Waitlist endpoint: paste your Google Apps Script web app URL here (see website/WAITLIST.md)
-const WAITLIST_URL=''
+const WAITLIST_URL='https://script.google.com/macros/s/AKfycbw3w6KGbi9vG34qntX7XiV8PF2mg_HbDmnkM2LURwRtG8DEvsC3VxaQ2JnrNRe9IZOo/exec'
 let ctx,gain,nodes=[],loading,playing=false,waiting=false,revision=0,minutes=0,deadline=0,asleep=false,animation=0
 const scene=$('.scene'),still=by('still'),toggles=all('.toggle')
 $('.levels').innerHTML=[7,13,9,18,11,6,15,9,5].map((n,i)=>'<i style="height:'+n+'px;animation-delay:-'+(i*0.19)+'s"></i>').join('')
