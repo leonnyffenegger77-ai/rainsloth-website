@@ -1,114 +1,242 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rainsloth: sleep sounds with a sloth</title>
-<meta name="description" content="Rainsloth is a cozy sleep sounds app for iPhone with Mo the sloth. Rain, brook, ocean and more. Free to start. Coming soon to the App Store.">
-<meta name="theme-color" content="#FFF6E8">
-<meta property="og:title" content="Rainsloth: sleep sounds with a sloth">
-<meta property="og:description" content="Soft sounds and a sleepy sloth called Mo. Coming soon to the App Store.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://leonnyffenegger77-ai.github.io/rainsloth-website/img/og.png">
-<link rel="icon" href="favicon.png">
-<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css">
-</head>
-<body class="home">
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav"><div class="wrap">
-<a class="brand" href="index.html"><img src="img/apple-touch-icon.png" alt="" width="38" height="38">Rainsloth</a>
-<nav aria-label="Main"><a href="#sounds">Sounds</a><a href="#mixes">Mixes</a><a href="#tree">Mo's tree</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
-<a class="btn small" href="#get">Coming soon</a>
-</div></header>
-<main id="main">
-
-<section class="hero" id="top"><div class="wrap">
-<p class="kicker">Sleep sounds with a sloth</p>
-<h1>A place to fall <span class="hl">asleep.</span></h1>
-<p class="lead">Rain, brooks and a very sleepy friend called Mo. Free to start, no account.</p>
-<div class="cta" id="get"><a class="btn store " href="#" data-store aria-label="Coming soon to the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.66-3.4-.036-.014-3.186-1.224-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Coming soon to the</small><b>App Store</b></span></a></div>
-</div>
-<div class="stage" aria-hidden="true">
-<div class="stack"><div class="card" style="--bg:#D9DDF7"><img src="img/mo/new/headphones.webp" alt="" width="360" height="360"><b>Rain</b></div><div class="card" style="--bg:#FFE2A6"><img src="img/mo/new/waving.webp" alt="" width="360" height="360"><b>Hello, Mo</b></div><div class="card" style="--bg:#FBDCCB"><img src="img/mo/new/lantern.webp" alt="" width="360" height="360"><b>Lantern glow</b></div><div class="card" style="--bg:#DCEBC6"><img src="img/mo/new/leaf-umbrella.webp" alt="" width="360" height="360"><b>Rainy leaf</b></div><div class="card" style="--bg:#FFF0C9"><img src="img/mo/new/sleeping-cap.webp" alt="" width="360" height="360"><b>Nightcap</b></div></div>
-</div>
-</section>
-
-<section class="rt-sec"><div class="wrap narrow">
-<p class="rt" data-reveal>Mo has nowhere to be. So get cozy, <img src="img/mo/new/leaf.webp" alt="" width="260" height="260"> let the rain fall on big leaves and listen to a slow brook. No ads, no account, no hurry. Just soft sounds and a very sleepy friend until you drift off. <img src="img/mo/new/sleeping-cap.webp" alt="" width="260" height="260"></p>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rainsloth — A softer end to your day</title>
+<meta name="theme-color" content="#fff9ed">
+<meta property="og:type" content="website"><meta property="og:title" content="Rainsloth — A softer end to your day"><meta property="og:description" content="Meet Bean and listen to Ambient Tide. Rainsloth is coming to iPhone."><meta property="og:image" content="img/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Meet Bean and listen to Ambient Tide. Mix soft ambient tones with ocean waves and set a sleep timer. Rainsloth is coming to iPhone.">
+<link rel="icon" href="favicon.png" type="image/png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;--ink:#202f45;--muted:#485869;--paper:#fff9ed;--paper2:#f5edda;--blue:#1c354b;--line:#262f4629;color:var(--ink);background:var(--paper);font:500 18px/1.6 'Avenir Next','Segoe UI',Arial,sans-serif;-webkit-font-smoothing:antialiased;transition:color .5s,background .5s}body.dark{--paper:#17283d;--ink:#fff3de;--muted:#d4dde4;--paper2:#22364e;--blue:#112032;--line:#ffffff35}svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:middle}.defs{position:absolute;width:0;height:0}.wrap{width:min(86%,1160px);margin:auto}button,input,a{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}button,a{cursor:pointer;border:none;padding:0;background:none;text-decoration:none;font-weight:600}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #df922a;outline-offset:6px}button{transition:transform .2s,background .2s}img{width:100%;display:block}h1,h2,.logo{font-family:'Iowan Old Style','Palatino Linotype',Georgia,serif;letter-spacing:-.061em;line-height:1.025;margin:0;font-weight:normal}h1{font-size:clamp(62px,7.1vw,99px)}h2{font-size:clamp(45px,4.9vw,72px)}p{color:var(--muted);margin:22px 0;max-width:460px}header,nav,.right,.logo,.heroActions,.button,.date,.caption,.cue,.mixcontrols,.timer,.times,footer,.signup form,.slider label,.levels,.timer span{display:flex;align-items:center}header,footer{height:106px;gap:30px;justify-content:space-between;font-size:16px}.logo{gap:10px;font-weight:bold;font-size:32px}.logo img{width:49px}.right,nav{gap:36px}.right{gap:17px}.theme{width:44px;height:44px;border-radius:50%}.theme:hover{background:var(--paper2)}.button{font-weight:650;font-size:16px;background:var(--ink);color:var(--paper);border-radius:60px;padding:12px 24px;justify-content:center;gap:11px;transition:transform .2s}.button:hover{transform:translateY(-2px)}.button:active{transform:scale(.98)}nav a:hover,footer button:hover{text-decoration:underline;text-underline-offset:6px}
+.top{position:relative;overflow:hidden;background:radial-gradient(ellipse 46% 60% at 77% 47%,#ffd78a36,transparent)}.hero,.story,.mixer,.signup{display:grid;align-items:center;grid-template-columns:51% 49%}.hero{position:relative;padding:clamp(22px,3vw,55px) 0 clamp(114px,10vw,170px);z-index:1}.date{font-size:15px;font-weight:650;gap:8px;margin-bottom:23px}.date svg{width:19px;fill:currentColor;stroke:none}em{position:relative;white-space:nowrap}em svg{position:absolute;bottom:-.083em;left:0;width:100%;height:.18em;z-index:-1}.intro p{font-size:clamp(18px,1.52vw,21px);line-height:1.55;margin:32px 0}.heroActions,.mixcontrols{gap:29px}.honey{color:#1c2c3c;background:#ffc25a;padding:16px 26px;font-size:17px;font-weight:700}.honey:hover{background:#ffb642}.honey svg{width:19px}.adjust,#reset{font-size:16px;border-bottom:1px solid currentColor}.caption{margin-top:19px;font-size:14px;gap:10px;color:var(--muted)}.levels{height:21px;gap:3px}.levels i{border-radius:4px;background:currentColor;width:2px;transition:height .25s}.playing .levels i{animation:level .7s ease-in-out infinite alternate}@keyframes level{to{transform:scaleY(.25)}}
+.scene{position:relative;aspect-ratio:1;isolation:isolate}.character{position:absolute;inset:0;width:100%;height:100%;border-radius:45%;mix-blend-mode:multiply;mask-image:radial-gradient(ellipse 51% 50%,black 89%,transparent 100%);overflow:hidden}.dark .character{mix-blend-mode:normal;mask-image:radial-gradient(ellipse 50% 50%,black 67%,transparent 99%)}.dark .scene{filter:brightness(.87)}.glow{position:absolute;inset:6%;background:radial-gradient(ellipse,#ffcf7399,transparent 69%);transition:opacity 1s}.character img,.character video{position:absolute;inset:0;height:100%;width:100%;object-fit:cover;pointer-events:none}.character video{visibility:hidden}.character video.show{visibility:visible}.star{color:#edac43;position:absolute;pointer-events:none;width:26px;height:38px;animation:twinkle 5s ease-in-out infinite}.s1{left:8%;top:26%;transform:rotate(13deg)}.s2{left:22%;top:12%;width:14px;animation-delay:-2s}.s3{right:3%;top:52%;width:19px;animation-delay:-1s}.s4{bottom:18%;left:3%;width:15px;animation-delay:-3s}.scribble{position:absolute;top:9%;right:11%;font:italic 29px Georgia,serif;transform:rotate(9deg);transition:opacity .5s;pointer-events:none}.scribble svg{position:absolute;top:90%;right:40%;width:73px;height:46px}.sleep{position:absolute;right:14%;top:9%;font:italic bold 25px Georgia;pointer-events:none;color:var(--ink)}.sleep i{opacity:0;position:absolute}.asleep .sleep i{animation:drift 5s linear infinite}.asleep .sleep i:nth-child(2){animation-delay:1.65s}.asleep .sleep i:nth-child(3){animation-delay:3.3s}.settled .scribble{opacity:0}@keyframes drift{0%{opacity:0;transform:scale(.65)}30%,64%{opacity:.85}100%{opacity:0;transform:translate(38px,-54px) rotate(14deg) scale(1.15)}}@keyframes twinkle{50%{opacity:.38;scale:.76}}
+.shore{position:absolute;bottom:-2px;width:100%;height:clamp(154px,15vw,275px);pointer-events:none}.shore svg{width:110%;margin-left:-5%;height:100%;stroke:none}.far{fill:#ccdcd9}.middle{fill:#809fa9}.near{fill:var(--blue)}.dark .far{fill:#314b63}.dark .middle{fill:#263e55}.foam{stroke:#ffffff55;stroke-width:2.4}.shore path,.foam{animation:swell 18s ease-in-out infinite alternate}.middle{animation-duration:13s!important;animation-direction:alternate-reverse!important}.playing .near{animation-duration:10s}.foam path{animation:none}@keyframes swell{from{transform:translate(-40px,-3px)}to{transform:translate(56px,6px)}}
+.ocean{background:var(--blue);color:#fff9ed;--muted:#d4dfe6}.mixer{padding:84px 0 115px;grid-template-columns:41% 51%;gap:8%}.cue{gap:10px;color:#fbc875;margin-bottom:20px;font-weight:600}.mixer p{max-width:370px;margin-bottom:30px}.slider{display:grid;grid-template-columns:1fr 49% 48px;align-items:center;gap:15px;padding:19px 0;border-bottom:1px solid #ffffff29}.slider label,.timer span{gap:12px;font-weight:600;font-size:17px;white-space:nowrap}.slider output{font-size:15px;text-align:right;color:#f9d28a;font-variant-numeric:tabular-nums}.slider input{appearance:none;border:none;padding:0;margin:0;background:linear-gradient(90deg,#ffcb78 var(--v),#ffffff38 var(--v)) center/100% 4px no-repeat;height:34px;width:100%;min-width:0;cursor:pointer}.slider input::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:50%;background:#fff5e4}.slider input::-moz-range-thumb{width:17px;height:17px;border:none;border-radius:50%;background:#fff5e4}.timer{margin-top:25px;justify-content:space-between;gap:12px}.times{gap:4px}.times button{padding:7px 11px;font-size:15px;border-radius:24px}.times button[aria-pressed=true]{color:#1c354b;background:#ffe4ad}small,#error{display:block;font-size:14px;color:#d4dfe6;margin-top:14px}
+.story{padding:124px 0;grid-template-columns:44% 46%;gap:10%}.story img{transform:rotate(-5deg)}.faq{max-width:800px;padding:35px 0 110px}.faq h2{margin-bottom:44px;text-align:center}details{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-size:20px;font-weight:600;padding:21px 0;list-style:none;display:flex;justify-content:space-between;gap:18px}summary::-webkit-details-marker{display:none}summary:after{content:'+'}details[open] summary:after{content:'−'}details p{margin:0 0 25px;max-width:680px}.end{background:var(--paper2)}.signup{grid-template-columns:62% 32%;gap:6%;max-width:1000px;padding:78px 0}.signup form{background:var(--paper);padding:6px;border-radius:48px;max-width:524px;border:1px solid var(--line)}.signup input{font:inherit;color:inherit;min-width:0;flex:1;padding:10px 15px;border:none;background:none;border-radius:30px}.signup input::placeholder{color:var(--muted)}.signup button{padding:13px 24px;font-size:16px}.signup img{max-width:270px;margin:auto}footer{border-top:1px solid var(--line);justify-content:flex-start;font-size:15px}footer .logo{margin-right:auto;font-size:26px}footer img{max-width:36px}dialog{border:none;background:var(--paper);color:var(--ink);border-radius:24px;width:min(90%,520px);padding:36px}dialog h2{font-size:38px}dialog::backdrop{background:#131f35ab}dialog p{white-space:pre-line}#status{margin-top:12px;font-size:16px}.inview{animation:appear .85s ease-out both}@keyframes appear{from{opacity:0;transform:translateY(13px)}}[hidden]{display:none!important}
+@media(max-width:1040px){.wrap{width:90%}.mixer{gap:5%;grid-template-columns:39% 56%}.slider{grid-template-columns:1fr 40% 44px}.times button{padding:6px 8px}.heroActions,.mixcontrols{gap:18px}.honey{padding:14px 21px}.intro p{max-width:390px}.scribble{right:8%;top:5%;font-size:24px}.logo{font-size:28px}nav{gap:22px}}
+@media(max-width:840px){nav{display:none}.mixer,.story,.signup{grid-template-columns:1fr;gap:38px;max-width:580px}.mixer{padding:55px 0 70px}.mixer br{display:none}.mixer br:after{content:' '}.mixer p{max-width:460px}.story,.signup{text-align:center;padding:65px 0}.story img{max-width:325px;margin:auto}.story p,.signup p,.signup form{margin-left:auto;margin-right:auto}.signup img{order:-1;max-width:190px}.hero{grid-template-columns:1fr;text-align:center;padding:26px 0 90px}.scene{width:min(94%,455px);margin:auto}.intro p{margin:22px auto;max-width:420px}.intro{z-index:2}.date,.heroActions,.caption{justify-content:center}.date{margin-bottom:17px}.caption{margin-top:13px}.hero h1{font-size:clamp(54px,10.3vw,76px)}header{height:80px}.shore{height:175px}.scribble{top:13%}.faq{padding:30px 0 75px}.faq h2{margin-bottom:24px}}
+@media(max-width:520px){.logo{font-size:24px;gap:6px}.logo img{width:36px}.right{gap:4px}header{height:74px;gap:5px}header .button{font-size:14px;padding:10px 14px}.theme{width:38px}.hero{padding:22px 0 61px}.hero h1{font-size:clamp(49px,13.6vw,67px)}.intro p{font-size:17px;max-width:350px;margin:21px auto}.date{font-size:14px}.honey{font-size:16px;padding:13px 19px}.caption{font-size:13px}.scene{width:100%}.shore{height:134px}.scribble{font-size:22px}.scribble svg{width:47px;height:32px}.star{width:18px}.s2,.s4{width:12px}.slider{grid-template-columns:1fr 38% 35px;gap:9px;padding:13px 0}.slider label,.timer span{font-size:15px;gap:7px}.slider output{font-size:14px}.slider svg,.timer svg{width:19px}.times{gap:1px}.timer{gap:4px}.times button{font-size:14px;padding:7px}.mixer{padding:41px 0 56px;gap:10px}.cue{font-size:16px}p{font-size:17px}.signup form{background:none;border:none;padding:0;flex-direction:column;gap:10px}.signup input,.signup form button{width:100%;padding:14px 20px}.signup input{background:var(--paper)}.signup img{max-width:150px}summary{font-size:17px}footer{gap:14px;font-size:14px}footer .logo{font-size:20px}footer .logo img{width:29px}.story img{max-width:265px}.story,.signup{gap:25px}h2{font-size:42px}}
+@media(max-width:380px){.slider{grid-template-columns:1fr 32% 34px}.slider label{font-size:14px}.timer{flex-wrap:wrap}.logo{font-size:21px}.right .button{padding:9px 10px}.heroActions{gap:12px}.honey{padding:12px 15px;font-size:15px}.adjust{font-size:15px}footer .logo img{display:none}}
+footer{flex-wrap:wrap;height:auto;min-height:106px;padding:20px 0;row-gap:10px}@media(max-width:520px){footer .logo{width:100%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.scene.floating{filter:none}.hero:has(.floating){z-index:40}.character.docked{position:fixed;inset:auto 18px 18px auto;z-index:30;width:clamp(102px,14vw,168px);height:auto;aspect-ratio:1;border-radius:50%;overflow:hidden;mask-image:none;mix-blend-mode:normal;box-shadow:0 5px 25px #0f243438;background:#fff9ed;animation:appear .45s ease-out}.character.docked img,.character.docked video{object-fit:cover}.scene{min-width:0}</style></head>
+<body><noscript>Open this file in your browser with JavaScript enabled to use the sound mixer.</noscript>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4.9Q6 2.4 8.4 3.8L20 10.6Q22 12 20 13.4L8.4 20.2Q6 21.6 6 19Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8 5V19M16 5V19" stroke-width="4.7"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M20.6 14.3A9 9 0 0 1 9.7 3.4 9 9 0 1 0 20.6 14.3Z"/><path d="M17 3v5m-2.5-2.5h5"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+<symbol id="waves" viewBox="0 0 24 24"><path d="M2 7q2.5-3 6 0t7 0q3.4-3 7 0M2 12q2.5-3 6 0t7 0q3.4-3 7 0M2 17q2.5-3 6 0t7 0q3.4-3 7 0"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="focus" viewBox="0 0 24 24"><path d="M2 12v1m4-6v11m4-15v18m4-14v10m4-12v14m4-9v4"/></symbol>
+<symbol id="brook" viewBox="0 0 24 24"><path d="M12 2C10 6 5 10 5 15a7 7 0 0 0 14 0C19 10 14 6 12 2ZM9 15q0 2 2 3"/></symbol>
+<symbol id="fire" viewBox="0 0 24 24"><path d="M11 2C11 8 4 10 5 16a7.1 7.1 0 0 0 14-2q0-4-3-6 0 3-2 3 1-6-3-9Zm1 12q-5 6 0 7 5-1 0-7Z"/></symbol>
+<symbol id="spark" viewBox="0 0 32 44"><path d="M16 1Q17 20 31 21Q17 24 16 43Q14 24 1 22Q15 20 16 1Z" stroke="currentColor" stroke-width="2" fill="currentColor"/></symbol>
+</defs></svg>
+<div class="top" id="home">
+<header class="wrap"><a class="logo" href="#home"><img src="img/bean/bean2.png" alt="">Rainsloth</a>
+<nav><a href="#mix">Sound mixer</a><a href="#bean">Meet Bean</a><a href="#faq">FAQ</a></nav>
+<div class="right"><button type="button" class="theme" aria-label="Night mode" aria-pressed="false"><svg><use href="#moon"/></svg></button><a href="#join" class="button">Join waitlist</a></div></header>
+<main class="wrap hero">
+<div class="intro"><div class="date"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path stroke="none" d="M17 12.5c0 3.2 2.8 4.3 2.9 4.3-.1.1-.5 1.6-1.5 3-1 1.4-1.8 2.6-3.2 2.6-1.5 0-2-.8-3.5-.8-1.6 0-2.2.8-3.5.9-1.4 0-2.5-1.5-3.3-2.7C3 17 1.7 12.4 3.6 9.2a5.2 5.2 0 0 1 4.4-2.7c1.4 0 2.6.9 3.5.9s2.4-1.1 4.1-1c.7.1 2.6.4 3.9 2.2-.1 0-2.5 1.4-2.5 3.9zM14.4 4.7C15.1 3.8 15.7 2.6 15.5 1.3c-1.1 0-2.4.7-3.1 1.6-.7.8-1.3 2.1-1.2 3.3 1.2.1 2.5-.6 3.2-1.5z"/></svg>Coming soon to iPhone</div>
+<h1>A softer end<br>to <em>your day.<svg viewBox="0 0 360 19" preserveAspectRatio="none"><path d="M4 16Q119 -3 354 9Q267 5 111 12L28 17" stroke="#eeaa43" stroke-width="4"/></svg></em></h1>
+<p>Still thinking about today? Settle in with Bean, a sleepy sloth, and let soft ocean waves carry you to sleep.</p>
+<div class="heroActions"><button class="button honey toggle"><svg><use href="#play"/></svg><span>Play Ambient Tide</span></button><a href="#mix" class="adjust">Adjust mix</a></div>
+<div class="caption"><div class="levels" aria-hidden="true"></div><span id="description">Focus Ambient + Ocean Waves</span></div></div>
+<div class="scene"><div class="glow"></div>
+<button class="character" aria-label="Play Ambient Tide with Bean">
+<img src="img/bean/bean3.jpeg" id="still" alt="Bean holding his leaf beside a glowing paper lantern">
+<video id="night" src="media/bean4.mp4" preload="metadata" muted playsinline disablepictureinpicture></video>
+<video id="morning" src="media/bean5.mp4" preload="metadata" muted playsinline disablepictureinpicture></video>
+</button>
+<svg class="star s1"><use href="#spark"/></svg><svg class="star s2"><use href="#spark"/></svg><svg class="star s3"><use href="#spark"/></svg><svg class="star s4"><use href="#spark"/></svg>
+<div class="sleep" aria-hidden="true"><i>z</i><i>z</i><i>z</i></div>
+<span class="scribble">Bean<svg viewBox="0 0 86 56"><path d="M78 3Q78 43 6 42m16-13L5 42l17 10"/></svg></span>
+</div></main>
+<div class="shore" aria-hidden="true"><svg viewBox="0 0 1540 220" preserveAspectRatio="none">
+<path class="far" d="M-250 56 Q-85 4 128 59T560 87T942 67T1336 49T1860 39V240H-250Z"/>
+<path class="middle" d="M-260 70Q-30 113 239 86T671 120T1100 112T1505 84T1860 104V240H-260Z"/>
+<path class="near" d="M-260 100Q-110 66 160 124T614 140T1062 152T1489 118T1860 100V240H-260Z"/>
+<g class="foam"><path d="M30 153q57 15 129 16m12 0h23m1025-21q90-5 162-25m22-6 38-12M384 196q48 1 94-8m-13 12 53-11m558 2 48-4m8 0 14-2"/></g>
+</svg></div></div>
+<section class="ocean" id="mix"><div class="wrap mixer">
+<div><div class="cue"><svg><use href="#waves"/></svg>Sound mixer</div><h2>Find your <br>quiet.</h2><p>Bring the waves closer, add a crackling fire or leave just a little sound in the room.</p>
+<div class="mixcontrols"><button class="button honey toggle"><svg><use href="#play"/></svg><span>Play mix</span></button><button id="reset">Reset mix</button></div><div id="error" role="status"></div></div>
+<div class="board"><div class="sliders"></div><div class="timer"><span><svg><use href="#clock"/></svg> Sleep timer</span><div class="times"><button data-time="0" aria-pressed="true">Off</button><button data-time="15">15m</button><button data-time="30">30m</button><button data-time="45">45m</button></div></div><small id="remaining">Choose a timer or pause whenever you like.</small></div>
 </div></section>
-
-<section class="panel-sec" id="sounds"><div class="panel">
-<div class="panel-text"><p class="kicker">The sounds</p><h2>Gateway to sleep.</h2><p class="lead">Seven soft loops without a single click. Three are free. Everything lives on your phone, so it works offline and with the screen off.</p></div>
-<img class="panel-mo" src="img/mo/new/headphones.webp" alt="Mo the sloth with headphones" loading="lazy" width="720" height="720">
-<div class="chips" aria-label="Sounds in Rainsloth"><span>Rain</span><span>Brook</span><span>Brown noise</span><span>Ocean waves</span><span>Fireplace</span><span>White noise</span><span>Focus ambient</span></div>
-</div></section>
-
-<section class="pin fanwrap" id="mixes"><div class="sticky">
-<div class="head"><p class="kicker">Mixes and timer</p><h2>Mix your own night.</h2><p class="lead">Start with one of Mo's cozy scenes or blend your own. A sleep timer fades it out gently.</p></div>
-<div class="fan"><div class="mcard" style="--bg:#FFE2A6"><img src="img/mo/new/leaf-umbrella.webp" alt="" loading="lazy" width="300" height="300"><b>Rainy leaf</b><span>Rain, Brown Noise</span></div><div class="mcard" style="--bg:#D9DDF7"><img src="img/mo/new/sleeping-cap.webp" alt="" loading="lazy" width="300" height="300"><b>Moon night</b><span>Brown Noise, Focus Ambient</span></div><div class="mcard" style="--bg:#FBDCCB"><img src="img/mo/new/lantern.webp" alt="" loading="lazy" width="300" height="300"><b>Lantern glow</b><span>Focus Ambient, Rain</span></div><div class="mcard" style="--bg:#DCEBC6"><img src="img/mo/new/tea.webp" alt="" loading="lazy" width="300" height="300"><b>Cozy corner</b><span>Ocean Waves, White Noise</span></div></div>
-</div></section>
-
-<section class="pin cloud" id="among"><div class="sticky">
-<div class="cloud-text"><p class="kicker">Mo's little world</p><h2>You will find yourself among sloths.</h2><p class="lead">No streaks, no pressure. Every calm evening hangs one leaf on Mo's tree.</p></div>
-<div class="tiles" aria-hidden="true"><span class="tile"><img src="img/mo/new/waving.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/laughing.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/yawning.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/leaf.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/lantern.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/headphones.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/leaf-umbrella.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/tea.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/sleepy.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/sleeping-cap.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/heart.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/amazed.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/open-arms.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/sitting.webp" alt="" loading="lazy" width="120" height="120"></span><span class="tile"><img src="img/mo/new/branch.webp" alt="" loading="lazy" width="120" height="120"></span></div>
-</div></section>
-
-<section class="pin hscroll" id="tree"><div class="sticky">
-<div class="head"><p class="kicker">Mo's tree</p><h2>One leaf for every calm evening.</h2></div>
-<ol class="track" aria-label="Stages of Mo's tree"><li style="--bg:#FFF0C9"><img src="img/tree/1-sprout.webp" alt="" loading="lazy" width="260" height="274"><b>Sprout</b><span>night 1</span></li><li style="--bg:#DCEBC6"><img src="img/tree/5-sapling.webp" alt="" loading="lazy" width="260" height="274"><b>Sapling</b><span>night 5</span></li><li style="--bg:#D9DDF7"><img src="img/tree/10-young-tree.webp" alt="" loading="lazy" width="260" height="274"><b>Young tree</b><span>night 10</span></li><li style="--bg:#FFE2A6"><img src="img/tree/20-first-lantern.webp" alt="" loading="lazy" width="260" height="274"><b>First lantern</b><span>night 20</span></li><li style="--bg:#F6D6E4"><img src="img/tree/60-blossoms.webp" alt="" loading="lazy" width="260" height="274"><b>Blossoms</b><span>night 60</span></li><li style="--bg:#FBDCCB"><img src="img/tree/365-a-year-with-mo.webp" alt="" loading="lazy" width="260" height="274"><b>A year with Mo</b><span>night 365</span></li></ol>
-</div></section>
-
-<section class="tabs-sec"><div class="wrap">
-<h2>Enough to fall asleep. More if you stay.</h2>
-<div class="tabbar" role="tablist"><button role="tab" aria-selected="true" aria-controls="tab-free" id="t-free">Free</button><button role="tab" aria-selected="false" aria-controls="tab-plus" id="t-plus" tabindex="-1">Plus</button></div>
-<div class="tabpanel" id="tab-free" role="tabpanel" aria-labelledby="t-free">
-<ul class="ticks"><li>Rain, Brook and Brown Noise</li><li>One sound at a time</li><li>Sleep timer up to 30 minutes</li><li>Mo and his leaf tree</li></ul>
-<img src="img/shots/sounds.webp" alt="Sounds screen with Rain, Brook and Brown Noise" loading="lazy" width="700" height="1521"></div>
-<div class="tabpanel" id="tab-plus" role="tabpanel" aria-labelledby="t-plus" hidden>
-<ul class="ticks"><li>All seven sounds</li><li>Mix sounds and save favourites</li><li>Longer timers, play until morning</li><li>Cozy scenes with Mo</li></ul>
-<img src="img/shots/cozy-scenes.webp" alt="Cozy scenes with Mo" loading="lazy" width="700" height="1521"></div>
-</div></section>
-
-<section class="price" id="pricing"><div class="wrap">
-<h2>Free to start. Fair if you stay.</h2>
-<div class="plans">
-<div class="pc"><h3>Monthly</h3><p class="amt"><b>$3.99</b><span>per month</span></p><p>Cancel any time in your iPhone settings.</p></div>
-<div class="pc best"><span class="badge">Most loved</span><h3>Yearly</h3><p class="amt"><b>$24.99</b><span>per year</span></p><p>7 days free, then yearly. About $2.08 a month.</p></div>
-<div class="pc"><h3>Lifetime</h3><p class="amt"><b>$49.99</b><span>once</span></p><p>Pay once, keep Plus forever.</p></div>
-</div>
-<p class="fine">Planned launch prices in US dollars, shown in your local currency in the App Store. They may change before release. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the period. You can manage or cancel them any time in your iPhone settings. The lifetime option is a one-time purchase. See the <a href="terms.html">Terms of Use</a>.</p>
-</div></section>
-
-<div class="marquee" aria-hidden="true"><div class="mq"><span>Rain</span><i aria-hidden="true">✦</i><span>Brook</span><i aria-hidden="true">✦</i><span>Brown noise</span><i aria-hidden="true">✦</i><span>Ocean waves</span><i aria-hidden="true">✦</i><span>Fireplace</span><i aria-hidden="true">✦</i><span>White noise</span><i aria-hidden="true">✦</i><span>Focus ambient</span><i aria-hidden="true">✦</i><span>Rain</span><i aria-hidden="true">✦</i><span>Brook</span><i aria-hidden="true">✦</i><span>Brown noise</span><i aria-hidden="true">✦</i><span>Ocean waves</span><i aria-hidden="true">✦</i><span>Fireplace</span><i aria-hidden="true">✦</i><span>White noise</span><i aria-hidden="true">✦</i><span>Focus ambient</span><i aria-hidden="true">✦</i><span>Rain</span><i aria-hidden="true">✦</i><span>Brook</span><i aria-hidden="true">✦</i><span>Brown noise</span><i aria-hidden="true">✦</i><span>Ocean waves</span><i aria-hidden="true">✦</i><span>Fireplace</span><i aria-hidden="true">✦</i><span>White noise</span><i aria-hidden="true">✦</i><span>Focus ambient</span><i aria-hidden="true">✦</i><span>Rain</span><i aria-hidden="true">✦</i><span>Brook</span><i aria-hidden="true">✦</i><span>Brown noise</span><i aria-hidden="true">✦</i><span>Ocean waves</span><i aria-hidden="true">✦</i><span>Fireplace</span><i aria-hidden="true">✦</i><span>White noise</span><i aria-hidden="true">✦</i><span>Focus ambient</span><i aria-hidden="true">✦</i></div></div>
-
-<section class="faqs" id="faq"><div class="wrap narrow">
-<h2>Good to know</h2>
-<details><summary>Is Rainsloth available yet?</summary><p>Not yet. Rainsloth is coming soon to the App Store for iPhone. This page will get the real download button on launch day.</p></details>
-<details><summary>Is it free?</summary><p>The app is free to download and use with three sounds (Rain, Brook, Brown Noise), one at a time, and a sleep timer up to 30 minutes. Rainsloth Plus unlocks all sounds, mixing, longer timers and cozy scenes. Prices are on this page and shown again, in your currency, before you buy.</p></details>
-<details><summary>Do I need an account?</summary><p>No. There is no sign-up and no login. Your mixes, settings and Mo's tree stay on your iPhone.</p></details>
-<details><summary>Does it work offline?</summary><p>Yes. All sounds are stored in the app, so Rainsloth works in flight mode.</p></details>
-<details><summary>Does it keep playing with the screen locked?</summary><p>That is how it is built to work: sounds keep playing in the background and can be stopped from the lock screen. Playback will be checked on real iPhones before launch.</p></details>
-<details><summary>What does Mo do?</summary><p>Mo keeps you company. He lights the lantern in the evening, says good morning, and hangs a leaf on his tree for each calm evening you spend with Rainsloth. Miss a night and nothing is lost: the tree is a keepsake, not a streak to protect.</p></details>
-<details><summary>Is this a medical app?</summary><p>No. Rainsloth helps you wind down and relax. It does not diagnose, treat or cure sleep problems. If you struggle with sleep for a long time, please talk to a doctor.</p></details>
-<details><summary>What data do you collect?</summary><p>Very little: no account, no ads, no tracking across apps or websites. Details are in the <a href="privacy.html">Privacy Policy</a>.</p></details>
-<details><summary>Will there be an Android version?</summary><p>Not planned for the first release. Rainsloth starts on iPhone.</p></details>
-</div></section>
-
-<section class="duo"><div class="wrap">
-<div class="big gold"><img src="img/mo/new/waving.webp" alt="" loading="lazy" width="360" height="360"><h3>Meet Mo.</h3><p>A very sleepy sloth. Coming soon to your iPhone.</p><a class="btn store " href="#" data-store aria-label="Coming soon to the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.66-3.4-.036-.014-3.186-1.224-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Coming soon to the</small><b>App Store</b></span></a></div>
-<div class="big night"><img src="img/mo/new/heart.webp" alt="" loading="lazy" width="360" height="360"><h3>Say hi.</h3><p>Questions, ideas or a lonely leaf? Mo reads everything.</p><a class="btn light" href="support.html">Support</a></div>
-</div></section>
-</main>
-<footer><div class="wrap">
-<div class="cols">
-<div><a class="brand" href="index.html"><img src="img/apple-touch-icon.png" alt="" width="38" height="38">Rainsloth</a><p>Soft sounds and a sleepy sloth called Mo. Coming soon to the App Store for iPhone.</p></div>
-<div><h4>Rainsloth</h4><ul><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul></div>
-<div><h4>Say hi</h4><ul><li><a href="mailto:leonnyffenegger77@gmail.com">leonnyffenegger77@gmail.com</a></li><li class="soon">Instagram, soon</li><li class="soon">TikTok, soon</li></ul></div>
-</div>
-<p class="legal">Rainsloth is published by Bettina Ludwig, Wartenbergstrasse 24, Basel, Switzerland. &copy; 2026 Rainsloth. Apple, the Apple logo, iPhone and App Store are trademarks of Apple Inc. Rainsloth is not affiliated with or endorsed by Apple.</p>
-</div></footer>
-<script src="js/main.js" defer></script>
-</body>
-</html>
+<section class="wrap story" id="bean"><div><img src="img/bean/bean6.png" alt="Bean listening to headphones on his favourite branch" loading="lazy"></div><article><h2>Meet Bean.</h2><p>Bean has a favourite branch, a little lantern and absolutely no plans for tomorrow.</p><p>When you press play, he pulls a leaf over his head. When the timer runs out, your mix gently fades away.</p><button id="replay" class="adjust">Watch Bean settle in</button></article></section>
+<section class="wrap faq" id="faq"><h2>Before you drift off</h2>
+<details><summary>Can I listen without the app?</summary><p>Yes. Ambient Tide starts with Bean if your browser allows it. Scroll down to wake him up and fade out the sound. Press play in the mixer to keep listening. Keep this page open while you listen. Some phones pause browser audio when the screen locks.</p></details>
+<details><summary>What’s in Ambient Tide?</summary><p>It’s our favourite pairing. A low, sustained ambient tone sits beneath the slow rise and fall of ocean waves. Choose Reset mix to get back to Bean’s settings.</p></details>
+<details><summary>Will Rainsloth be free?</summary><p>We’re planning a free version with rain, a brook, brown noise and a timer up to 30 minutes. Plus will include more sounds, longer timers and saved mixes. You can try the sounds on this page for free.</p></details>
+<details><summary>When can I get Rainsloth?</summary><p>We’re starting with iPhone. There’s no release date yet. Join the waitlist for a single email when the app is available.</p></details></section>
+<section class="end" id="join"><div class="wrap signup"><div><h2>A note from Bean.</h2><p id="invite">One email, when Rainsloth lands on iPhone. Just your address, no account.</p><form><input type="email" autocomplete="email" placeholder="Your email address" required maxlength="254" aria-label="Email address"><button class="button honey">Join waitlist</button></form><div id="status" role="status"></div></div><img loading="lazy" src="img/bean/bean7.png" alt="Bean holding a letter with a little heart"></div>
+<footer class="wrap"><a class="logo" href="#home"><img src="img/bean/bean1.png" alt="">Rainsloth</a><button id="credits">Sound credits</button><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></footer></section>
+<dialog><h2></h2><p></p><form method="dialog"><button class="button">Close</button></form></dialog>
+<script>const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],by=id=>document.getElementById(id)
+const reduce=matchMedia('(prefers-reduced-motion: reduce)')
+const glyph=id=>'<svg aria-hidden="true"><use href="#'+id+'"/></svg>'
+const names=['Focus Ambient','Ocean Waves','Brook','Fireplace'],files=['focus','ocean','brook','fireplace'],symbols=['focus','waves','brook','fire']
+const defaults=[55,22,0,0],values=[...defaults]
+const imgs={'night-last.jpg':'img/bean/bean9.jpeg','night-first.jpg':'img/bean/bean10.jpeg'}
+const url=file=>imgs[file]
+// Waitlist endpoint: paste your Google Apps Script web app URL here (see website/WAITLIST.md)
+const WAITLIST_URL=''
+let ctx,gain,nodes=[],loading,playing=false,waiting=false,revision=0,minutes=0,deadline=0,asleep=false,animation=0
+const scene=$('.scene'),still=by('still'),toggles=all('.toggle')
+$('.levels').innerHTML=[7,13,9,18,11,6,15,9,5].map((n,i)=>'<i style="height:'+n+'px;animation-delay:-'+(i*0.19)+'s"></i>').join('')
+$('.sliders').innerHTML=names.map((name,i)=>'<div class="slider"><label for="sound'+i+'">'+glyph(symbols[i])+name+'</label><input type="range" id="sound'+i+'" min="0" max="100" value="'+defaults[i]+'"><output for="sound'+i+'"></output></div>').join('')
+let automatic=true,away=false,blocked=false,fade=null,offTimer,parkTimer,firstTry
+const bean=$('.character')
+function dock(on){
+ if(on===bean.classList.contains('docked'))return
+ if(on){bean.classList.add('docked');scene.classList.add('floating')}
+ else{bean.classList.remove('docked');scene.classList.remove('floating')}
+}
+function sync(){
+ const standard=values.every((v,i)=>v===defaults[i])
+ toggles.forEach((b,i)=>{b.querySelector('use').setAttribute('href',playing?'#pause':'#play');b.querySelector('span').textContent=waiting?'Loading…':(playing?'Pause ':'Play ')+(i||!standard?'mix':'Ambient Tide');b.disabled=waiting})
+ bean.setAttribute('aria-label',playing?'Pause mix':'Play mix with Bean')
+ $('#description').textContent=values.filter(Boolean).length>2?'Your mix · '+values.filter(Boolean).length+' sounds':names.filter((_,i)=>values[i]).join(' + ')||'Play to restore Ambient Tide'
+ if(blocked&&!playing&&!waiting)$('#description').textContent='Tap play to hear Focus Ambient + Ocean Waves';document.body.classList.toggle('playing',playing)
+ all('.slider input').forEach((e,i)=>{e.value=values[i];e.style.setProperty('--v',values[i]+'%');e.nextElementSibling.textContent=values[i]+'%';e.setAttribute('aria-valuetext',values[i]+' percent')})
+}
+function animate(sleep,force=false){
+ if(asleep===sleep&&!force)return
+ asleep=sleep;const version=++animation
+ scene.classList.toggle('settled',sleep);scene.classList.remove('asleep')
+ const clip=by(sleep?'night':'morning')
+ function stop(){for(const video of all('video')){video.pause();video.classList.remove('show');video.onended=null;video.onplaying=null}}
+ function finish(){if(version!==animation)return;still.src=url(sleep?'night-last.jpg':'night-first.jpg');scene.classList.toggle('asleep',sleep);stop();dock(false)}
+ stop()
+ if(reduce.matches){finish();return}
+ clip.muted=true;clip.currentTime=0;clip.onended=finish;clip.onerror=finish
+ clip.onplaying=()=>{if(version===animation)clip.classList.add('show')}
+ clip.play().catch(finish)
+}
+async function prepare(){
+ const buffers=await Promise.all(files.map(async n=>{const r=await fetch('audio/'+n+'.mp3');if(!r.ok)throw Error('audio');return ctx.decodeAudioData(await r.arrayBuffer())}))
+ gain=ctx.createGain();gain.gain.value=0;fade=ctx.createGain();gain.connect(fade);fade.connect(ctx.destination)
+ const at=ctx.currentTime+.06
+ nodes=buffers.map((buf,i)=>{let src=ctx.createBufferSource(),level=ctx.createGain();src.buffer=buf;src.loop=true;level.gain.value=values[i]/100;src.connect(level);level.connect(gain);src.start(at);return level})
+}
+function volume(){nodes.forEach((node,i)=>node.gain.setTargetAtTime(values[i]/100,ctx.currentTime,.05))}
+function setTimer(){
+ deadline=playing&&minutes?Date.now()+minutes*60000:0
+ if(playing){let g=gain.gain,t=ctx.currentTime;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.linearRampToValueAtTime(.84,t+.65);if(minutes){g.setValueAtTime(.84,t+60*minutes-15);g.linearRampToValueAtTime(0,t+60*minutes)}}
+ all('[data-time]').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.time)===minutes?'true':'false'))
+ clock()
+}
+function clock(){let left=Math.ceil((deadline-Date.now())/1000);if(deadline&&left<=0){pause();$('#remaining').textContent='Your timer ended. Goodnight.';return}
+ $('#remaining').textContent=deadline?Math.floor(left/60)+':'+String(left%60).padStart(2,'0')+' remaining · Fades out over the last 15 seconds.':minutes?'Starts when you press play.':'Choose a timer or pause whenever you like.'}
+function pause(fromScroll=false){ if(!fromScroll){automatic=false;blocked=false}clearTimeout(offTimer);const ticket=++revision;playing=false;waiting=false;deadline=0;if(gain){let t=ctx.currentTime;gain.gain.cancelScheduledValues(t);gain.gain.setTargetAtTime(0,t,.055);setTimeout(()=>{if(revision===ticket&&!playing)ctx.suspend().catch(()=>{})},380)}animate(false);sync();clock()}
+function ramp(to,seconds){
+ if(!fade)return
+ const t=ctx.currentTime,g=fade.gain
+ if(g.cancelAndHoldAtTime)g.cancelAndHoldAtTime(t)
+ else {const v=g.value;g.cancelScheduledValues(t);g.setValueAtTime(v,t)}
+ g.linearRampToValueAtTime(to,t+seconds)
+}
+function scrollCheck(){
+ const box=scene.getBoundingClientRect(),origin=box.top+window.scrollY
+ const start=Math.max(80,origin+box.height*.17-window.innerHeight*.28)
+ const next=away?window.scrollY>start*.44:window.scrollY>start
+ if(next!==away){
+  away=next
+  clearTimeout(parkTimer);clearTimeout(offTimer)
+  if(away){
+   if(automatic){
+    animate(false)
+    parkTimer=setTimeout(()=>dock(false),10100)
+    if(playing){
+     ramp(0,9.8)
+     offTimer=setTimeout(()=>{if(automatic&&away)pause(true)},9900)
+    }else if(waiting){++revision;waiting=false;sync()}
+   }
+  }else{
+   dock(false)
+   if(automatic){
+    animate(true)
+    if(playing)ramp(1,1.7)
+    else if(!waiting)startMix(true)
+   }
+  }
+ }
+ if(away&&automatic&&box.bottom<box.height*.53&&by('morning').classList.contains('show'))dock(true)
+}
+function wakeDock(){
+ if(automatic&&away&&scene.getBoundingClientRect().bottom<scene.offsetHeight*.53)dock(true)
+}
+by('morning').addEventListener('playing',wakeDock)
+window.addEventListener('scroll',scrollCheck,{passive:true})
+window.addEventListener('resize',scrollCheck)
+async function startMix(auto=false){
+ if(waiting)return
+ if(playing)return
+ const ticket=++revision;waiting=true;$('#error').textContent='';if(!values.some(Boolean))reset();sync()
+ try{
+ ctx??=new (window.AudioContext||window.webkitAudioContext)()
+ if(ctx.state==='suspended'&&auto){
+  waiting=false;blocked=true;sync()
+  ctx.resume().then(()=>{if(ticket===revision&&ctx.state==='running'&&!away&&automatic&&!playing&&!waiting)startMix(true)}).catch(()=>{})
+  return
+ }
+ const ready=ctx.resume()
+ if(!away)animate(true)
+ loading??=prepare()
+ await Promise.all([ready,loading])
+ if(ctx.state==='suspended')throw Error('blocked')
+ if(ticket!==revision)return
+ blocked=false;volume();playing=true;waiting=false
+ fade.gain.cancelScheduledValues(ctx.currentTime);fade.gain.setValueAtTime(0,ctx.currentTime);ramp(1,auto?2.3:1.2)
+ sync();setTimer()
+ }catch(e){if(ticket!==revision)return;loading=null;if(auto){blocked=true;waiting=false;sync();return}pause();$('#error').textContent='The mix could not load. Please try again.';$('#description').textContent='Couldn’t start audio. Tap to retry.'}
+}
+async function toggle(){
+ if(waiting)return
+ if(playing){pause();return}
+ automatic=!away
+ return startMix(false)
+}
+function unlock(e){
+ if(blocked&&automatic&&!away&&!playing&&!waiting&&!e.target.closest('button,a,input,summary,dialog'))startMix(false)
+}
+document.addEventListener('click',unlock)
+function reset(){defaults.forEach((v,i)=>values[i]=v);volume();sync()}
+all('.toggle,.character').forEach(b=>b.onclick=toggle)
+all('.slider input').forEach((e,i)=>e.oninput=()=>{values[i]=+e.value;volume();sync();if(playing&&!values.some(Boolean))pause()})
+$('#reset').onclick=reset
+all('[data-time]').forEach(b=>b.onclick=()=>{minutes=Number(b.dataset.time);setTimer()})
+setInterval(clock,1000);document.addEventListener('visibilitychange',clock)
+window.addEventListener('pagehide',()=>{if(playing||waiting)pause()})
+$('.theme').onclick=()=>{let d=document.body.classList.toggle('dark');$('.theme').setAttribute('aria-pressed',String(d));$('.theme').innerHTML=glyph(d?'sun':'moon')}
+$('#replay').onclick=()=>{window.scrollTo({top:0,behavior:reduce.matches?'instant':'smooth'});if(!away||!automatic)animate(true,true)}
+reduce.onchange=()=>{if(reduce.matches)animate(asleep,true)}
+sync()
+function init(){
+ scrollCheck()
+ if(!away){animate(true);firstTry=startMix(true)}
+ else still.src=url('night-first.jpg')
+}
+init()
+if('IntersectionObserver'in window){let observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('inview');observer.unobserve(e.target)}}));all('.story,.signup,.board').forEach(x=>observer.observe(x))}
+function info(title,text){$('dialog h2').textContent=title;$('dialog p').textContent=text;$('dialog').showModal()}
+$('#credits').onclick=()=>info('Sound credits','Freesound recordings, edited for looping. All four are CC0.\n\nFocus Ambient · Wandering by Andrewkn\nOcean Waves · Calm ocean waves by SamsterBirdies\nBrook · Stream 1 by richwise\nFireplace · RagingFireplace by kkswinso')
+const form=$('.signup form'),statusEl=$('#status')
+const mailOk=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)
+try{if(localStorage.getItem('beanJoined')){form.hidden=true;statusEl.textContent='You’re on the list. See you at launch!'}}catch{}
+form.onsubmit=async e=>{
+ e.preventDefault()
+ const b=form.querySelector('button'),input=form.querySelector('input'),email=input.value.trim()
+ if(!mailOk(email)){statusEl.textContent='Check your email address.';return}
+ if(!WAITLIST_URL){statusEl.textContent='The waitlist opens very soon. Please try again later.';return}
+ b.disabled=true;b.textContent='Joining…';statusEl.textContent=''
+ try{
+  // Google Apps Script web apps do not send CORS headers, so this is a fire-and-forget POST (no-cors).
+  await fetch(WAITLIST_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({email,page:location.hostname})})
+  try{localStorage.setItem('beanJoined','1')}catch{}
+  form.hidden=true;statusEl.textContent='You’re on the list. See you at launch!'
+ }catch{statusEl.textContent='Could not save your email. Please try again.'}
+ finally{b.disabled=false;b.textContent='Join waitlist'}
+}
+</script></body></html>
