@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Rainsloth — A softer end to your day</title>
 <meta name="theme-color" content="#fff9ed">
 <meta property="og:url" content="https://rainsloth.netlify.app/"><meta property="og:type" content="website"><meta property="og:title" content="Rainsloth — A softer end to your day"><meta property="og:description" content="Meet Bean and listen to Ambient Tide. Rainsloth is coming to iPhone."><meta property="og:image" content="https://rainsloth.netlify.app/img/og.png"><meta name="twitter:card" content="summary_large_image">
@@ -17,6 +17,19 @@
 @media(max-width:520px){.logo{font-size:24px;gap:6px}.logo img{width:36px}.right{gap:4px}header{height:74px;gap:5px}header .button{font-size:14px;padding:10px 14px}.theme{width:38px}.hero{padding:22px 0 61px}.hero h1{font-size:clamp(49px,13.6vw,67px)}.intro p{font-size:17px;max-width:350px;margin:21px auto}.date{font-size:14px}.honey{font-size:16px;padding:13px 19px}.caption{font-size:13px}.scene{width:100%}.shore{height:134px}.scribble{font-size:22px}.scribble svg{width:47px;height:32px}.star{width:18px}.s2,.s4{width:12px}.slider{grid-template-columns:1fr 38% 35px;gap:9px;padding:13px 0}.slider label,.timer span{font-size:15px;gap:7px}.slider output{font-size:14px}.slider svg,.timer svg{width:19px}.times{gap:1px}.timer{gap:4px}.times button{font-size:14px;padding:7px}.mixer{padding:41px 0 56px;gap:10px}.cue{font-size:16px}p{font-size:17px}.signup form{background:none;border:none;padding:0;flex-direction:column;gap:10px}.signup input,.signup form button{width:100%;padding:14px 20px}.signup input{background:var(--paper)}.signup img{max-width:150px}summary{font-size:17px}footer{gap:14px;font-size:14px}footer .logo{font-size:20px}footer .logo img{width:29px}.story img{max-width:265px}.story,.signup{gap:25px}h2{font-size:42px}}
 @media(max-width:380px){.slider{grid-template-columns:1fr 32% 34px}.slider label{font-size:14px}.timer{flex-wrap:wrap}.logo{font-size:21px}.right .button{padding:9px 10px}.heroActions{gap:12px}.honey{padding:12px 15px;font-size:15px}.adjust{font-size:15px}footer .logo img{display:none}}
 footer{flex-wrap:wrap;height:auto;min-height:106px;padding:20px 0;row-gap:10px}@media(max-width:520px){footer .logo{width:100%}}
+@media(max-width:840px){
+html{-webkit-text-size-adjust:100%}
+.character.docked{width:58px;inset:auto 12px calc(12px + env(safe-area-inset-bottom)) auto;box-shadow:0 3px 14px #0f243438}
+body.nodock .character.docked{display:none}
+.times button{min-width:44px;min-height:44px;padding:0 12px;font-size:15px}.times{gap:2px}
+.adjust,#reset,#replay{display:inline-flex;align-items:center;min-height:44px}
+.slider input{height:44px}.slider input::-webkit-slider-thumb{width:24px;height:24px}.slider input::-moz-range-thumb{width:24px;height:24px}
+.theme{width:44px}
+footer{column-gap:4px;row-gap:0;padding:12px 0 calc(12px + env(safe-area-inset-bottom))}footer button,footer a:not(.logo){display:inline-flex;align-items:center;min-height:44px;padding:0 10px}footer .logo{min-height:48px;margin-bottom:4px}
+summary{min-height:48px;align-items:center}
+.signup input{font-size:17px}
+}
+@media(max-width:520px){.timer{flex-wrap:wrap;row-gap:6px}.times{width:100%;justify-content:space-between}.times button{flex:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .scene.floating{filter:none}.hero:has(.floating){z-index:40}.character.docked{position:fixed;inset:auto 18px 18px auto;z-index:30;width:clamp(102px,14vw,168px);height:auto;aspect-ratio:1;border-radius:50%;overflow:hidden;mask-image:none;mix-blend-mode:normal;box-shadow:0 5px 25px #0f243438;background:#fff9ed;animation:appear .45s ease-out}.character.docked img,.character.docked video{object-fit:cover}.scene{min-width:0}</style></head>
 <body><noscript>Open this file in your browser with JavaScript enabled to use the sound mixer.</noscript>
@@ -220,6 +233,8 @@ function init(){
 }
 init()
 if('IntersectionObserver'in window){let observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('inview');observer.unobserve(e.target)}}));all('.story,.signup,.board').forEach(x=>observer.observe(x))}
+const quiet=new Set()
+if('IntersectionObserver'in window){const io=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?quiet.add(e.target):quiet.delete(e.target));document.body.classList.toggle('nodock',quiet.size>0)});all('.board,.signup,.faq,footer,.story article').forEach(x=>io.observe(x))}
 function info(title,text){$('dialog h2').textContent=title;$('dialog p').textContent=text;$('dialog').showModal()}
 $('#credits').onclick=()=>info('Sound credits','Freesound recordings, edited for looping. All four are CC0.\n\nFocus Ambient · Wandering by Andrewkn\nOcean Waves · Calm ocean waves by SamsterBirdies\nBrook · Stream 1 by richwise\nFireplace · RagingFireplace by kkswinso')
 const form=$('.signup form'),statusEl=$('#status')
