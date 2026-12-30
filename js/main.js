@@ -3,7 +3,7 @@
 (() => {
   document.querySelectorAll('[data-store]').forEach((a) => a.addEventListener('click', (e) => e.preventDefault()));
 
-  // Free / Plus tabs
+  // Free / Pro tabs
   const tabs = [...document.querySelectorAll('.tabbar [role=tab]')];
   tabs.forEach((t) => t.addEventListener('click', () => {
     tabs.forEach((o) => { const on = o === t; o.setAttribute('aria-selected', on); o.tabIndex = on ? 0 : -1; document.getElementById(o.getAttribute('aria-controls')).hidden = !on; });
